@@ -21,7 +21,7 @@ const Experience = () => {
                 <div>
                   <h3>Founder</h3>
                   <h4>
-                    <a href="https://nzprintflow.web.app/" target="_blank" rel="noreferrer" style={{ textDecoration: 'none', color: 'inherit' }} onMouseOver={(e) => e.target.style.color = 'var(--clr-primary-500)'} onMouseOut={(e) => e.target.style.color = 'inherit'}>
+                    <a href="https://www.nzprintflow.my" target="_blank" rel="noreferrer" style={{ textDecoration: 'none', color: 'inherit' }} onMouseOver={(e) => e.target.style.color = 'var(--clr-primary-500)'} onMouseOut={(e) => e.target.style.color = 'inherit'}>
                       NZPrintFlow - Net-Zero Print Flow
                     </a>
                   </h4>
@@ -32,9 +32,9 @@ const Experience = () => {
 
             <div className="project-column">
               <p style={{ color: 'var(--clr-text-dark-muted)', marginBottom: '1.5rem', lineHeight: '1.6' }}>
-                Founded and architected NZPrintFlow, a modern cloud-based Software-as-a-Service (SaaS) application. Led the end-to-end product development, from initial concept and system architecture to deployment and user scaling.
+                Founded and architected NZPrintFlow, a modern cloud-based Software-as-a-Service (SaaS) application. Led the end-to-end full stack product development, from initial concept and UI/UX design to robust backend architecture, scalable cloud deployment, and system maintenance.
               </p>
-              <a href="https://nzprintflow.web.app/" target="_blank" rel="noreferrer" className="btn btn-outline" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', width: 'auto' }}>
+              <a href="https://www.nzprintflow.my" target="_blank" rel="noreferrer" className="btn btn-outline" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', width: 'auto' }}>
                 Visit NZPrintFlow <ExternalLink size={16} />
               </a>
             </div>
@@ -62,9 +62,9 @@ const Experience = () => {
               <div className="project-column">
                 <h5 className="project-title">Favoriot IoT Platform</h5>
                 <ul className="achievement-list">
-                  <li><CheckCircle2 size={16}/> Designed a real-time data processing engine integrating REST API, MQTT, CoAP, and WebSocket.</li>
+                  <li><CheckCircle2 size={16}/> Acted as Solution Architect and Backend Developer to design a real-time data processing engine integrating REST API, MQTT, CoAP, WebSocket, and MCP.</li>
                   <li><CheckCircle2 size={16}/> Developed ML backend pipelines (ingestion, preprocessing, training, inference) for predictive analytics and anomaly detection.</li>
-                  <li><CheckCircle2 size={16}/> Integrated Generative AI capabilities for intelligent automation and AI-assisted workflows.</li>
+                  <li><CheckCircle2 size={16}/> Integrated Generative AI & Large Language Models (LLMs) for intelligent automation, dynamic chat interfaces, and AI-assisted workflows.</li>
                   <li><CheckCircle2 size={16}/> Built Visual Computing AI solutions using YOLO for real-time video analytics on legacy IP/CCTV cameras without requiring hardware replacement.</li>
                   <li><CheckCircle2 size={16}/> Designed Bluetooth gateway solutions and microcontroller firmware for edge device connectivity.</li>
                   <li><CheckCircle2 size={16}/> Implemented integration middleware with SMS and payment gateways.</li>
@@ -80,6 +80,12 @@ const Experience = () => {
                   <li><CheckCircle2 size={16}/> Designed and implemented geotracking and location-based services for seamless asset and user tracking.</li>
                 </ul>
               </div>
+            </div>
+
+            <div style={{ marginTop: '2rem' }}>
+              <a href="https://favoriot.com" target="_blank" rel="noreferrer" className="btn btn-outline" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', width: 'auto' }}>
+                Visit Favoriot <ExternalLink size={16} />
+              </a>
             </div>
           </div>
         </div>

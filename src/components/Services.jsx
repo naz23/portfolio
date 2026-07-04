@@ -1,5 +1,5 @@
 import React from 'react';
-import { DatabaseZap, Cpu, BrainCircuit, ShieldCheck } from 'lucide-react';
+import { DatabaseZap, Cpu, BrainCircuit, ShieldCheck, Code2 } from 'lucide-react';
 import './Services.css';
 
 const Services = () => {
@@ -27,6 +27,12 @@ const Services = () => {
       title: "Cyber Security Integration",
       description: "Secure constrained IoT environments with lightweight intrusion detection (CHA-IDS) against routing layer attacks.",
       tags: ["IDS / IPS", "Lightweight Crypto", "Threat Mitigation"]
+    },
+    {
+      icon: <Code2 size={32} />,
+      title: "Full Stack Development",
+      description: "Build scalable, responsive, and secure web applications with modern frontend frameworks and robust backend architectures.",
+      tags: ["React", "Node.js", "Firebase", "API Design", "Cloud Infrastructure"]
     }
   ];
 

@@ -9,7 +9,7 @@ const Hero = () => {
         <div className="hero-content">
           <div className="availability-badge">
             <span className="pulse-dot"></span>
-            <span>System Integrator & Consultant</span>
+            <span>System Integrator, Full Stack Developer & Consultant</span>
           </div>
           
           <h1 className="hero-title">
@@ -17,7 +17,7 @@ const Hero = () => {
           </h1>
           
           <p className="hero-subtitle">
-            I am Mohamad Nazrin Napiah. I specialize in architecting secure integrations that bridge traditional infrastructure with modern Edge AI, lightweight telemetry, and robust cyber security.
+            I am Mohamad Nazrin Napiah. I specialize in architecting secure integrations that bridge traditional infrastructure with modern Edge AI, full stack web applications, lightweight telemetry, and robust cyber security.
           </p>
 
           <div className="hero-actions">
