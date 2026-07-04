@@ -1,5 +1,5 @@
 import React from 'react';
-import { DatabaseZap, Cpu, BrainCircuit, ShieldCheck, Code2 } from 'lucide-react';
+import { DatabaseZap, Cpu, BrainCircuit, ShieldCheck, Code2, LineChart } from 'lucide-react';
 import './Services.css';
 
 const Services = () => {
@@ -18,9 +18,9 @@ const Services = () => {
     },
     {
       icon: <BrainCircuit size={32} />,
-      title: "Edge AI & Machine Learning",
-      description: "Deploy predictive models directly to edge nodes for anomaly detection, environmental forecasting, and autonomous decision-making.",
-      tags: ["Edge AI", "Predictive Modeling", "Datathon Global Winner"]
+      title: "AI Engine & Machine Learning",
+      description: "Develop and deploy advanced algorithms, including predictive ML models for anomaly detection and Generative AI (LLMs) for intelligent automation and conversational interfaces.",
+      tags: ["Predictive Analytics", "Generative AI", "LLMs", "Edge AI"]
     },
     {
       icon: <ShieldCheck size={32} />,
@@ -31,8 +31,14 @@ const Services = () => {
     {
       icon: <Code2 size={32} />,
       title: "Full Stack Development",
-      description: "Build scalable, responsive, and secure web applications with modern frontend frameworks and robust backend architectures.",
-      tags: ["React", "Node.js", "Firebase", "API Design", "Cloud Infrastructure"]
+      description: "Build scalable, responsive, and secure web applications with modern frontend frameworks and robust backend architectures, including PWA support for native mobile views.",
+      tags: ["React", "Node.js", "Firebase", "PWA", "Cloud Infrastructure"]
+    },
+    {
+      icon: <LineChart size={32} />,
+      title: "Data Analytics & Insights",
+      description: "Transform massive datasets—from IoT telemetry to enterprise ERP and CRM systems—into actionable business intelligence using statistical analysis, EDA, and rich interactive dashboards.",
+      tags: ["Python/Pandas", "SQL", "Grafana", "Data Mining"]
     }
   ];
 

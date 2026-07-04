@@ -63,7 +63,7 @@ const Experience = () => {
                 <h5 className="project-title">Favoriot IoT Platform</h5>
                 <ul className="achievement-list">
                   <li><CheckCircle2 size={16}/> Acted as Solution Architect and Backend Developer to design a real-time data processing engine integrating REST API, MQTT, CoAP, WebSocket, and MCP.</li>
-                  <li><CheckCircle2 size={16}/> Developed ML backend pipelines (ingestion, preprocessing, training, inference) for predictive analytics and anomaly detection.</li>
+                  <li><CheckCircle2 size={16}/> Conducted comprehensive Exploratory Data Analysis (EDA) and feature engineering to develop ML backend pipelines for predictive analytics and anomaly detection.</li>
                   <li><CheckCircle2 size={16}/> Integrated Generative AI & Large Language Models (LLMs) for intelligent automation, dynamic chat interfaces, and AI-assisted workflows.</li>
                   <li><CheckCircle2 size={16}/> Built Visual Computing AI solutions using YOLO for real-time video analytics on legacy IP/CCTV cameras without requiring hardware replacement.</li>
                   <li><CheckCircle2 size={16}/> Designed Bluetooth gateway solutions and microcontroller firmware for edge device connectivity.</li>

@@ -33,11 +33,11 @@ const Navbar = () => {
         </div>
         
         <div className="nav-links desktop-only">
-          <a href="#about">About</a>
           <a href="#experience">Experience</a>
           <a href="#services">Services</a>
-          <a href="#demo">IoT Demo</a>
-          <a href="#projects">Case Studies</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#demo">Demo</a>
+          <a href="#projects">Projects</a>
           <button onClick={toggleTheme} className="theme-toggle" aria-label="Toggle Theme">
             {isDark ? <Sun size={20} /> : <Moon size={20} />}
           </button>
@@ -54,11 +54,11 @@ const Navbar = () => {
       {/* Mobile Menu Dropdown */}
       <div className={`mobile-menu ${mobileMenuOpen ? 'open' : ''} glass`}>
         <div className="mobile-nav-links">
-          <a href="#about" onClick={() => setMobileMenuOpen(false)}>About</a>
           <a href="#experience" onClick={() => setMobileMenuOpen(false)}>Experience</a>
           <a href="#services" onClick={() => setMobileMenuOpen(false)}>Services</a>
-          <a href="#demo" onClick={() => setMobileMenuOpen(false)}>IoT Demo</a>
-          <a href="#projects" onClick={() => setMobileMenuOpen(false)}>Case Studies</a>
+          <a href="#workflow" onClick={() => setMobileMenuOpen(false)}>Workflow</a>
+          <a href="#demo" onClick={() => setMobileMenuOpen(false)}>Demo</a>
+          <a href="#projects" onClick={() => setMobileMenuOpen(false)}>Projects</a>
           
           <div className="mobile-menu-actions">
             <button onClick={toggleTheme} className="theme-toggle" aria-label="Toggle Theme" style={{ justifyContent: 'flex-start', padding: '0.5rem 0' }}>
