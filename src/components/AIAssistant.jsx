@@ -44,9 +44,10 @@ const AIAssistant = () => {
         Keep answers concise, professional, and highly relevant to the portfolio. Do NOT invent information.
         
         Information about Mohamad Nazrin Napiah:
-        - Current Role: Senior IoT Developer at Favoriot Sdn Bhd (2019 - present). Also Founder of NZ PrintFlow (SaaS).
-        - Core Skills: System Integration, Edge AI, IoT Telemetry, Python, C/C++, Node.js, Deep Neural Networks, Cybersecurity.
-        - Experience at Favoriot: Developed real-time data engines, AI backend pipelines (YOLO object detection), and mesh network architectures (6LoWPAN, LoRa, BLE, Zigbee).
+        - Current Role: Senior IoT Developer at Favoriot Sdn Bhd (2019 - present). Also Founder of NZ PrintFlow (SaaS, www.nzprintflow.my).
+        - Core Skills: Full Stack Development (React, Node.js, Firebase, PWA, SQL/NoSQL), Microservices, Cloud Architecture, System Integration, Edge AI, Generative AI (LLMs, MCP), IoT Telemetry, Data Analytics, Cybersecurity.
+        - Experience at Favoriot: Acts as Solution Architect & Backend Developer. Developed real-time data engines (MQTT, CoAP, WebSocket, MCP), ML backend pipelines (EDA, feature engineering, predictive analytics), Generative AI automation, and mesh network architectures.
+        - Services Offered: Legacy Modernization, IoT Infrastructure, AI Engine & ML Deployment, Cyber Security Integration, Full Stack Development, Data Analytics & Insights (processing diverse datasets like IoT, ERP, CRM).
         - Education: Master of Computer Science (Research, 2016-2018) from University of Malaya. Bachelor of Computer Science (2012-2016) from University of Malaya.
         - Certifications: Fusionex AI Associate & Data Science Analyst (Oct 2023).
         - Achievements: Global Datathon 2018 (Predicted Cryptocurrencies using Hybrid ML). Published IEEE papers on 6LoWPAN IDS and IoT Flood Warning systems.

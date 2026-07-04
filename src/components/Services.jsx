@@ -31,8 +31,8 @@ const Services = () => {
     {
       icon: <Code2 size={32} />,
       title: "Full Stack Development",
-      description: "Build scalable, responsive, and secure web applications with modern frontend frameworks and robust backend architectures, including PWA support for native mobile views.",
-      tags: ["React", "Node.js", "Firebase", "PWA", "Cloud Infrastructure"]
+      description: "Build scalable web applications and microservices using modern frontend frameworks, robust backend architectures, SQL/NoSQL databases, and cloud infrastructure.",
+      tags: ["React / Node.js", "SQL / NoSQL", "Microservices", "Cloud Architecture", "PWA"]
     },
     {
       icon: <LineChart size={32} />,
