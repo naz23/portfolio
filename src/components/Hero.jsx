@@ -1,65 +1,88 @@
-import React from 'react';
-import { ArrowRight, Cpu, Network, Shield } from 'lucide-react';
+import { ArrowRight, BrainCircuit, Cpu, Globe } from 'lucide-react';
+import { useLang } from '../i18n/context';
 import './Hero.css';
 
-const Hero = () => {
-  return (
-    <header className="hero-section">
-      <div className="container hero-grid">
-        <div className="hero-content">
-          <div className="availability-badge">
-            <span className="pulse-dot"></span>
-            <span>System Integrator, Full Stack Developer & Consultant</span>
-          </div>
-          
-          <h1 className="hero-title">
-            Transforming Legacy Systems into <span className="text-gradient">Intelligent IoT & AI</span>
-          </h1>
-          
-          <p className="hero-subtitle">
-            I am Mohamad Nazrin Napiah. I specialize in architecting secure integrations that bridge traditional infrastructure with modern Edge AI, full stack web applications, lightweight telemetry, and robust cyber security.
-          </p>
-
-          <div className="hero-actions">
-            <a href="#services" className="btn btn-primary">
-              Explore Integration Services <ArrowRight size={18} />
-            </a>
-            <a href="#demo" className="btn btn-outline">
-              Live Edge AI Demo
-            </a>
-          </div>
-
-          <div className="tech-stack">
-            <span>Powered by:</span>
-            <div className="tech-icons">
-              <Cpu size={20} /> <Network size={20} /> <Shield size={20} />
-            </div>
-          </div>
-        </div>
-
-        <div className="hero-visual">
-          <div className="glow-orb animate-float"></div>
-          <div className="glass conversion-card animate-float" style={{ animationDelay: '1s' }}>
-             <div className="card-header">
-                <span className="card-label">Conversion Status</span>
-                <span className="badge badge-emerald">Online</span>
-             </div>
-             <div className="conversion-flow">
-                <div className="node old">Legacy PLC</div>
-                <div className="connector">
-                  <div className="data-packet"></div>
-                </div>
-                <div className="node new text-gradient">Edge AI Node</div>
-             </div>
-             <div className="card-footer">
-                <span>Latency: 12ms</span>
-                <span>Threats Blocked: 1,402</span>
-             </div>
-          </div>
-        </div>
-      </div>
-    </header>
-  );
+const pillarIcons = {
+  ai: BrainCircuit,
+  iot: Cpu,
+  web: Globe,
 };
 
-export default Hero;
+export default function Hero() {
+  const { t } = useLang();
+  const h = t.hero;
+
+  return (
+    <section id="top" className="hero-section">
+      <div className="container hero-grid">
+        <div className="hero-copy">
+          <div className="hero-status mono">
+            <span className="status-led" aria-hidden="true"></span>
+            <span>{h.eyebrow}</span>
+          </div>
+
+          <h1 className="hero-title">
+            {h.titleLead}
+            <span className="text-signal">{h.titleHighlight}</span>
+          </h1>
+
+          <p className="hero-subtitle">{h.subtitle}</p>
+
+          <ul className="hero-pillars" aria-label="Core service areas">
+            {h.pillars.map((pillar) => {
+              const Icon = pillarIcons[pillar.id];
+              return (
+                <li key={pillar.id} className="pillar-chip mono">
+                  <Icon size={15} aria-hidden="true" />
+                  <span>{pillar.label}</span>
+                </li>
+              );
+            })}
+          </ul>
+
+          <div className="hero-actions">
+            <a href="#contact" className="btn btn-primary">
+              <span>{h.primaryCta}</span>
+              <ArrowRight size={17} />
+            </a>
+            <a href="#work" className="btn btn-outline">
+              {h.secondaryCta}
+            </a>
+          </div>
+        </div>
+
+        <aside className="panel blueprint-card" aria-label={h.diagram.header}>
+          <div className="blueprint-header">
+            <span className="mono blueprint-title">{h.diagram.header}</span>
+            <span className="eyebrow-badge">{h.diagram.status}</span>
+          </div>
+
+          <div className="blueprint-flow">
+            {h.diagram.nodes.map((node, index) => (
+              <div key={node.code} className="blueprint-step">
+                <div className={`blueprint-node tone-${node.tone}`}>
+                  <span className="node-code mono">{node.code}</span>
+                  <div className="node-body">
+                    <div className="node-title">{node.title}</div>
+                    <div className="node-sub mono">{node.sub}</div>
+                  </div>
+                </div>
+                {index < h.diagram.nodes.length - 1 && (
+                  <div className="bus-connector" aria-hidden="true">
+                    <span className="bus-line"></span>
+                    <span className="bus-packet"></span>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+
+          <div className="blueprint-footer mono">
+            <span>{h.diagram.footerLeft}</span>
+            <span className="text-signal">{h.diagram.footerRight}</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  );
+}

@@ -33,11 +33,17 @@ jobs:
       - name: Install dependencies
         run: npm ci
         
-      - name: Build
+      - name: Run i18n check
+        run: npm run check:i18n
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build & Prerender
         run: npm run build
-        env:
-          VITE_GEMINI_API_KEY: ${{ secrets.VITE_GEMINI_API_KEY }}
-          VITE_AI_MODEL: ${{ secrets.VITE_AI_MODEL }}
+
+      - name: Run SEO & GEO check
+        run: npm run check:seo
           
       - name: Setup Pages
         uses: actions/configure-pages@v4

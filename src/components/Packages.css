@@ -1,0 +1,90 @@
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.package-card {
+  padding: 1.55rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.package-card.flagship {
+  border-color: var(--signal);
+  box-shadow: 0 0 0 1px var(--signal-soft);
+}
+
+.package-top {
+  margin-bottom: 0.9rem;
+}
+
+.package-card h3 {
+  font-size: 1.22rem;
+  margin-bottom: 0.45rem;
+}
+
+.package-for {
+  font-size: 0.76rem;
+  color: var(--cyan);
+  margin-bottom: 0.75rem;
+}
+
+.package-desc {
+  font-size: 0.91rem;
+  color: var(--muted);
+  margin-bottom: 1.1rem;
+}
+
+.package-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 1.4rem;
+  flex-grow: 1;
+}
+
+.package-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.package-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.package-btn {
+  width: 100%;
+}
+
+.package-form-link {
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--muted);
+  padding: 0.2rem;
+}
+
+.package-form-link:hover {
+  color: var(--signal);
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .packages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+}

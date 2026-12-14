@@ -1,74 +1,31 @@
-# AI & System Integrator Portfolio Template
+# Mohamad Nazrin Napiah — Portfolio
 
-A modern, responsive portfolio template built for AI engineers, system integrators, and software developers. It includes interactive AI and Machine Learning demo components powered by Google's Gemini API.
+Bilingual (English & Bahasa Malaysia) static portfolio for selling **AI Integration**, **IoT Integration**, and **Web Apps & Websites** services, built with React + Vite and pre-rendered for SEO and GEO (Local Search + AI Answer Engines).
 
-## Features
+- **Live (EN):** https://naz23.github.io/portfolio/
+- **Live (BM):** https://naz23.github.io/portfolio/ms/
 
-- **Modern UI/UX**: Clean, responsive design with smooth animations.
-- **Interactive AI Assistant**: A built-in chat interface demonstrating AI integration.
-- **Machine Learning Demo**: Visual components showcasing edge AI and ML concepts.
-- **Project & Experience Showcases**: Pre-built components to highlight your work and background.
-- **Easy Customization**: Built with React and Vite for fast development and simple modifications.
-
-## Technologies Used
-
-- **Framework**: [React](https://react.dev/) + [Vite](https://vitejs.dev/)
-- **Styling**: Vanilla CSS (Bespoke Design System)
-- **Icons**: [Lucide React](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/)
-- **AI Integration**: [@google/generative-ai](https://www.npmjs.com/package/@google/generative-ai)
-
-## Prerequisites
-
-- **Node.js**: Ensure you have [Node.js](https://nodejs.org/) (v16 or higher recommended).
-- **Gemini API Key**: You will need an API key from [Google AI Studio](https://aistudio.google.com/) to power the interactive AI assistant.
-
-## Installation
-
-1. **Clone the repository** (or download the source code):
-   ```bash
-   git clone <your-repo-url>
-   cd <your-repo-name>
-   ```
-
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-3. **Set up Environment Variables**:
-   Copy the example environment file and add your API key.
-   ```bash
-   cp .env.example .env.local
-   ```
-   Open `.env.local` and replace `your_gemini_api_key_here` with your actual Gemini API key.
-
-4. **Start the development server**:
-   ```bash
-   npm run dev
-   ```
-
-5. **Open in Browser**:
-   Visit `http://localhost:5173/` in your web browser.
-
-## Customization
-
-You can easily personalize this template by modifying the components in the `src/components/` directory:
-
-- **`Hero.jsx`**: Update your name, title, and introductory text.
-- **`Experience.jsx`**: Add your work history and resume details.
-- **`Services.jsx`**: Outline the services or skills you offer.
-- **`AIAssistant.jsx` / `InteractiveDemo.jsx` / `MLDemo.jsx`**: Customize the AI integration, prompts, and demo visualizations.
-- **`Footer.jsx`**: Update your social links and contact information.
-
-## Building for Production
-
-When you are ready to deploy your portfolio (e.g., to GitHub Pages, Vercel, or Netlify), create an optimized production build:
+## Scripts
 
 ```bash
-npm run build
+npm install
+npm run dev          # Local development server
+npm run check:i18n   # Verify EN/BM content parity & meta lengths
+npm run lint         # ESLint check
+npm run build        # Client bundle + SSR pre-render (/ & /ms/) + sitemap.xml
+npm run check:seo    # Verify pre-rendered HTML, JSON-LD, geo tags, sitemap, llms.txt
+npm run preview      # Preview production dist/ locally
 ```
-This will compile your application into the `dist/` folder, ready for deployment.
 
-## License
+## Updating Content
 
-This project is open-source and available under the [MIT License](LICENSE).
+All visible copy and Schema.org structured data draw from two mirrored dictionaries:
+
+- [src/content/en.js](src/content/en.js)
+- [src/content/ms.js](src/content/ms.js)
+
+Site-wide URLs, location metadata, and optional Google Search Console verification live in [src/lib/site.js](src/lib/site.js).
+
+## Root `robots.txt` & `llms.txt`
+
+Because this site lives at a `/portfolio/` subpath on GitHub Pages, place a copy of `public/robots.txt` and `public/llms.txt` in the root `naz23/naz23.github.io` repository so crawlers find them at `https://naz23.github.io/robots.txt` and `https://naz23.github.io/llms.txt`.

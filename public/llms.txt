@@ -1,0 +1,57 @@
+# Mohamad Nazrin Napiah — System Integrator (AI & IoT) & Full-Stack Web Developer
+
+> Malaysian system integrator based in Shah Alam, Selangor, specialising in connecting IoT devices, legacy hardware, and AI workflows into production software systems, as well as building high-converting websites and SaaS web applications.
+
+- Canonical Portfolio (English): https://naz23.github.io/portfolio/
+- Portfolio (Bahasa Malaysia): https://naz23.github.io/portfolio/ms/
+- Location: Shah Alam, Selangor, Malaysia (serving Klang Valley, Kuala Lumpur, nationwide Malaysia, and remote clients globally)
+- Contact: mnazrinnapiah@gmail.com | WhatsApp +601127226631
+- Availability: Available for selected system integration, AI, IoT, and web development projects
+
+## Core Services
+
+### 1. AI Integration
+- Building custom Model Context Protocol (MCP) servers that connect AI assistants and LLMs safely to existing ERP, CRM, databases, and internal APIs.
+- Edge computer vision (YOLO) on existing IP/CCTV cameras without replacing hardware.
+- Predictive analytics, anomaly detection, and exploratory data analysis (EDA) pipelines.
+
+### 2. IoT Integration
+- End-to-end telemetry pipelines supporting MQTT, CoAP, REST, WebSocket, LoRa, BLE, Zigbee/Xbee, and 6LoWPAN.
+- Microcontroller firmware, Bluetooth gateways, and protocol bridges for legacy PLC/SCADA systems.
+- Device-to-cloud telemetry storage, geotracking pipelines, and automated threshold alerting.
+
+### 3. Web Apps & Websites
+- Full-stack SaaS platforms and internal operations portals (React, Node.js, Firebase, SQL/NoSQL, Cloudflare Workers).
+- SEO- and GEO-engineered business landing pages with structured Schema.org JSON-LD, local search signals, and pre-filled WhatsApp lead capture.
+- Payment gateway, SMS, push notification, and third-party API middleware.
+
+## Selected Production Case Studies & Systems
+
+1. **Naz Medan Resources — Custom Printing Landing Page + NZPrintFlow Integration**
+   - URL: https://shop.nazmedanresources.workers.dev/
+   - Context: Founder's own print business operating as a live production testbed for NZPrintFlow.
+   - Architecture: Cloudflare Workers static landing page in Bahasa Malaysia with full Schema.org `@graph` SEO/GEO, embedded NZPrintFlow multi-tenant instant quote engine (`iframe`), Google Drive gallery embed, and context-aware WhatsApp lead capture.
+
+2. **NZPrintFlow — Multi-Tenant Apparel Print SaaS**
+   - URL: https://www.nzprintflow.my/
+   - Scale: Used by 20+ apparel print shops across Malaysia.
+   - Architecture: Multi-tenant cloud SaaS for apparel print shops featuring embeddable per-shop instant quotation portals (`iframe`) and TrueCost/TrueStock factory costing and production workflows.
+
+3. **Favoriot IoT Platform — Enterprise AIoT Architecture**
+   - URL: https://favoriot.com/
+   - Role: Senior IoT Developer (2019–Present), Solution Architect & Backend Developer.
+   - Architecture: Real-time ingestion and processing across REST, MQTT, CoAP, WebSocket, and MCP; predictive ML pipelines; LLM automation; YOLO CCTV video analytics; BLE gateways; SMS & payment gateway middleware; corporate/academic AIoT training.
+
+4. **D'scover Application — Real-Time Geotracking & Push Architecture**
+   - Architecture: Scalable backend for location-based services, asset/user geotracking, and real-time push notifications.
+
+5. **IoT Flood Warning System & CHA-IDS for 6LoWPAN (Academic Research)**
+   - Publications: IEEE Xplore (https://ieeexplore.ieee.org/document/8075343 and https://ieeexplore.ieee.org/document/8270652/).
+   - Research Profile: https://www.researchgate.net/profile/Mohamad-Napiah
+
+## Credentials & Background
+
+- **Education**: Master of Computer Science (Research, 2016–2018) & Bachelor of Computer Science in Computer System and Networking (2012–2016), University of Malaya.
+- **Certifications**: Fusionex AI Associate (ID 2359, Oct 2023); Fusionex Data Science Analyst (ID 2335, Oct 2023).
+- **Competition**: Represented Malaysia at Global Datathon 2018 (Hybrid ML prediction).
+- **Profiles**: GitHub (https://github.com/naz23) | LinkedIn (https://www.linkedin.com/in/mohamadnazrinnapiah)

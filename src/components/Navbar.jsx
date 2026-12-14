@@ -1,78 +1,105 @@
-import React, { useState, useEffect } from 'react';
-import { Menu, X, Sun, Moon } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Menu, X, Sun, Moon, ArrowUpRight } from 'lucide-react';
+import { useLang } from '../i18n/context';
+import { useTheme } from '../hooks/useTheme';
+import { SITE } from '../lib/site';
 import './Navbar.css';
 
-const Navbar = () => {
-  const [isDark, setIsDark] = useState(true);
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+export default function Navbar() {
+  const { t, otherLangHref, otherLangCode } = useLang();
+  const { isDark, toggleTheme } = useTheme();
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setMenuOpen(false);
     };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
-  const toggleTheme = () => {
-    setIsDark(!isDark);
-    if (isDark) {
-      document.body.classList.add('light-mode');
-    } else {
-      document.body.classList.remove('light-mode');
-    }
-  };
+  const hrefLangAttr = otherLangCode === 'ms' ? 'ms-MY' : 'en';
 
   return (
-    <nav className={`navbar glass ${isScrolled ? 'scrolled' : ''}`}>
-      <div className="container nav-content">
-        <div className="logo-area">
-          <div className="logo-box">MN</div>
-          <span className="logo-text text-gradient">Mohamad Nazrin Napiah</span>
-        </div>
-        
-        <div className="nav-links desktop-only">
-          <a href="#experience">Experience</a>
-          <a href="#services">Services</a>
-          <a href="#workflow">Workflow</a>
-          <a href="#demo">Demo</a>
-          <a href="#projects">Projects</a>
-          <button onClick={toggleTheme} className="theme-toggle" aria-label="Toggle Theme">
-            {isDark ? <Sun size={20} /> : <Moon size={20} />}
-          </button>
-          <a href="https://wa.me/601127226631" target="_blank" rel="noreferrer" className="btn btn-primary nav-btn">Get In Touch</a>
+    <nav className="navbar" aria-label="Primary">
+      <div className="container nav-inner">
+        <a href="#top" className="nav-brand">
+          <span className="brand-mark mono" aria-hidden="true">{SITE.initials}</span>
+          <span className="brand-copy">
+            <span className="brand-name">{SITE.shortBrand}</span>
+            <span className="brand-role mono">{t.nav.brandRole}</span>
+          </span>
+        </a>
+
+        <div className="nav-links">
+          {t.nav.links.map((item) => (
+            <a key={item.href} href={item.href} className="nav-link">
+              {item.label}
+            </a>
+          ))}
         </div>
 
-        <div className="mobile-only">
-          <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="mobile-menu-btn" aria-label="Toggle Menu">
-            {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        <div className="nav-controls">
+          <a
+            href={otherLangHref}
+            hrefLang={hrefLangAttr}
+            title={t.nav.langSwitchTitle}
+            className="nav-icon-btn mono"
+          >
+            {t.nav.langSwitchLabel}
+          </a>
+
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className="nav-icon-btn"
+            aria-label={isDark ? t.nav.themeToggleDark : t.nav.themeToggleLight}
+            title={isDark ? t.nav.themeToggleDark : t.nav.themeToggleLight}
+          >
+            {isDark ? <Sun size={17} /> : <Moon size={17} />}
+          </button>
+
+          <a href="#contact" className="btn btn-primary nav-cta">
+            <span>{t.nav.cta}</span>
+            <ArrowUpRight size={16} />
+          </a>
+
+          <button
+            type="button"
+            className="nav-icon-btn mobile-menu-trigger"
+            onClick={() => setMenuOpen((prev) => !prev)}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-nav-drawer"
+            aria-label={menuOpen ? t.nav.menuClose : t.nav.menuOpen}
+          >
+            {menuOpen ? <X size={19} /> : <Menu size={19} />}
           </button>
         </div>
       </div>
 
-      {/* Mobile Menu Dropdown */}
-      <div className={`mobile-menu ${mobileMenuOpen ? 'open' : ''} glass`}>
-        <div className="mobile-nav-links">
-          <a href="#experience" onClick={() => setMobileMenuOpen(false)}>Experience</a>
-          <a href="#services" onClick={() => setMobileMenuOpen(false)}>Services</a>
-          <a href="#workflow" onClick={() => setMobileMenuOpen(false)}>Workflow</a>
-          <a href="#demo" onClick={() => setMobileMenuOpen(false)}>Demo</a>
-          <a href="#projects" onClick={() => setMobileMenuOpen(false)}>Projects</a>
-          
-          <div className="mobile-menu-actions">
-            <button onClick={toggleTheme} className="theme-toggle" aria-label="Toggle Theme" style={{ justifyContent: 'flex-start', padding: '0.5rem 0' }}>
-              {isDark ? <Sun size={20} style={{ marginRight: '10px' }} /> : <Moon size={20} style={{ marginRight: '10px' }} />}
-              <span>{isDark ? 'Light Mode' : 'Dark Mode'}</span>
-            </button>
-            <a href="https://wa.me/601127226631" target="_blank" rel="noreferrer" className="btn btn-primary nav-btn" style={{ width: '100%', textAlign: 'center', marginTop: '1rem' }} onClick={() => setMobileMenuOpen(false)}>
-              Get In Touch
+      {menuOpen && (
+        <div id="mobile-nav-drawer" className="mobile-drawer">
+          <div className="container mobile-drawer-inner">
+            {t.nav.links.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="mobile-link"
+                onClick={() => setMenuOpen(false)}
+              >
+                {item.label}
+              </a>
+            ))}
+            <a
+              href="#contact"
+              className="btn btn-primary mobile-cta"
+              onClick={() => setMenuOpen(false)}
+            >
+              {t.nav.cta}
             </a>
           </div>
         </div>
-      </div>
+      )}
     </nav>
   );
-};
-
-export default Navbar;
+}

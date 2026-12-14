@@ -1,0 +1,35 @@
+# Robots rules for Mohamad Nazrin Napiah Portfolio
+# Note: Place a copy of this file at https://naz23.github.io/robots.txt (user-site repo)
+# so domain-root crawlers and AI agents discover it automatically.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://naz23.github.io/portfolio/sitemap.xml

@@ -1,0 +1,181 @@
+.work-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filter-btn {
+  padding: 0.48rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.filter-btn.active {
+  background: var(--signal-soft);
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+.case-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Schematic header */
+.case-schematic {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+
+.schematic-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+}
+
+.schematic-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--signal);
+}
+
+.schematic-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sch-link {
+  stroke: var(--border-strong);
+  stroke-width: 2;
+  stroke-dasharray: 4 3;
+}
+
+.sch-arrow {
+  fill: var(--signal);
+}
+
+.sch-box {
+  fill: var(--surface);
+  stroke: var(--border-strong);
+  stroke-width: 1.25;
+}
+
+.sch-bar.tone-signal { fill: var(--signal); }
+.sch-bar.tone-amber { fill: var(--amber); }
+.sch-bar.tone-cyan { fill: var(--cyan); }
+
+.sch-title {
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 700;
+  fill: var(--text);
+}
+
+.sch-sub {
+  font-family: var(--font-mono);
+  font-size: 8.8px;
+  fill: var(--muted);
+}
+
+.case-body {
+  padding: 1.45rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.case-context {
+  font-size: 0.74rem;
+  color: var(--amber);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.45rem;
+}
+
+.case-body h3 {
+  font-size: 1.22rem;
+  margin-bottom: 1rem;
+}
+
+.case-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.case-details dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 0.18rem;
+}
+
+.case-details dd {
+  font-size: 0.9rem;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.case-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.case-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+}
+
+.case-link {
+  padding: 0.48rem 0.9rem;
+  font-size: 0.84rem;
+}
+
+@media (max-width: 900px) {
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+}
